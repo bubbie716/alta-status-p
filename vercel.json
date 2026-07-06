@@ -1,0 +1,9 @@
+{
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://stats.uptimerobot.com/7lkm8JlfbE",
+        "permanent": true
+      }
+    ]
+  }
